@@ -1,0 +1,85 @@
+{
+  "message_shield": {
+    "model_name": "DistilBERT Scam Classifier",
+    "version": "1.0.0",
+    "framework": "PyTorch / Transformers",
+    "task": "Text Classification",
+    "input_type": "string",
+    "output_type": "probability",
+    "training_dataset": "CyberShield Scam Messages v1.2",
+    "evaluation_metrics": {
+      "accuracy": 0.942,
+      "f1_score": 0.938
+    },
+    "last_updated": "2026-07-06"
+  },
+  "sentiment_engine": {
+    "model_name": "RoBERTa Intent Sentiment",
+    "version": "1.0.0",
+    "framework": "PyTorch / Transformers",
+    "task": "Intent & Sentiment Extraction",
+    "input_type": "string",
+    "output_type": "intent_score_vector",
+    "training_dataset": "Intent Corpus v3.0",
+    "evaluation_metrics": {
+      "accuracy": 0.895,
+      "f1_score": 0.887
+    },
+    "last_updated": "2026-07-06"
+  },
+  "url_shield": {
+    "model_name": "LightGBM Link Predictor",
+    "version": "2.1.0",
+    "framework": "LightGBM / Scikit-Learn",
+    "task": "Tabular Domain Risk Classification",
+    "input_type": "extracted_features_vector",
+    "output_type": "risk_score",
+    "training_dataset": "Malicious URLs Catalog v4.1",
+    "evaluation_metrics": {
+      "roc_auc": 0.965,
+      "accuracy": 0.928
+    },
+    "last_updated": "2026-07-06"
+  },
+  "job_shield": {
+    "model_name": "DistilBERT + XGBoost Hybrid Job",
+    "version": "1.2.0",
+    "framework": "Transformers + XGBoost",
+    "task": "Text Classification + Tabular Risk Fusion",
+    "input_type": "hybrid_job_features",
+    "output_type": "fraud_probability",
+    "training_dataset": "Fake Jobs Registry v2.0",
+    "evaluation_metrics": {
+      "accuracy": 0.954,
+      "precision": 0.941
+    },
+    "last_updated": "2026-07-06"
+  },
+  "telegram_shield": {
+    "model_name": "DistilBERT + Rule Engine Hybrid Telegram",
+    "version": "1.0.0",
+    "framework": "Transformers + Heuristics",
+    "task": "Hybrid Threat Classification",
+    "input_type": "telegram_channel_payload",
+    "output_type": "threat_index",
+    "training_dataset": "Telegram Signal Scams Catalog",
+    "evaluation_metrics": {
+      "f1_score": 0.912,
+      "recall": 0.925
+    },
+    "last_updated": "2026-07-06"
+  },
+  "qr_shield": {
+    "model_name": "Rule Engine + Feature Engine QR Node",
+    "version": "2.0.0",
+    "framework": "Regex + Structured Heuristics",
+    "task": "QR Target Risk Assessment",
+    "input_type": "decoded_qr_text",
+    "output_type": "transaction_risk_severity",
+    "training_dataset": "UPI QR Scams Blocklist",
+    "evaluation_metrics": {
+      "accuracy": 0.992
+    },
+    "last_updated": "2026-07-06"
+  }
+}

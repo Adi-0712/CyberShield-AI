@@ -1,0 +1,20 @@
+{
+  "known_scam_domains": [
+    "paypal-secure-auth.net", "secure-verify.net", "win-prize.net", "claim-refund.net",
+    "verification-portal.org", "update-bank-details.com", "crypto-double.click",
+    "giftcard-claim.info", "irs-tax-refund.online", "dhl-parcel-delivery.top",
+    "ups-customs-fee.work", "telegram-investment-signals.xyz", "parttime-job-onboarding.top"
+  ],
+  "known_scam_keywords": [
+    "giftcard", "double investment", "cash prize winner", "account frozen verify now",
+    "unauthorized transaction alert", "claim refund processing fee", "telegram signals passive profit"
+  ],
+  "known_scam_phrases": [
+    "double your money in 24 hours", "a registration fee of $50 is required",
+    "send your otp to verify", "your account has been suspended",
+    "congratulations you won a free gift card"
+  ],
+  "suspicious_tlds": [
+    "xyz", "top", "work", "icu", "click", "gq", "cf", "tk", "ml", "ga", "fit", "buzz", "cn", "ru"
+  ]
+}

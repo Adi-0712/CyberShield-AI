@@ -1,0 +1,34 @@
+[
+  {
+    "text": "Hey, what are you doing tonight? Let's get coffee.",
+    "label": "safe"
+  },
+  {
+    "text": "Double your crypto in 24 hours on our Telegram channel t.me/vipcrypto",
+    "label": "investment_scam"
+  },
+  {
+    "text": "Congratulations! You won a $1000 gift card cash prize. Click here http://win-prize.net",
+    "label": "lottery_scam"
+  },
+  {
+    "text": "Urgent debit alert: Your bank account is frozen. Send your OTP immediately to verify.",
+    "label": "banking_scam"
+  },
+  {
+    "text": "Join our official VIP signal group for daily passive profit updates: t.me/profit",
+    "label": "telegram"
+  },
+  {
+    "text": "Work from home part-time. Earn $50/hr. $50 training fee required upfront.",
+    "label": "fake_job"
+  },
+  {
+    "text": "upi://pay?pa=scam@okaxis&pn=Refund&am=5000",
+    "label": "qr_fraud"
+  },
+  {
+    "text": "Login to update your PayPal password immediately at http://paypal-secure-auth.net",
+    "label": "phishing"
+  }
+]

@@ -1,0 +1,33 @@
+# Central constants defining threat assessment tags and indices
+
+# Risk Levels
+RISK_SAFE = "SAFE"
+RISK_LOW = "LOW"
+RISK_MEDIUM = "MEDIUM"
+RISK_HIGH = "HIGH"
+RISK_CRITICAL = "CRITICAL"
+
+RISK_LEVELS = [RISK_SAFE, RISK_LOW, RISK_MEDIUM, RISK_HIGH, RISK_CRITICAL]
+
+# Threat Categories
+CAT_PHISHING = "Phishing"
+CAT_INVESTMENT_SCAM = "Investment Scam"
+CAT_QR_FRAUD = "QR Fraud"
+CAT_FAKE_JOB = "Fake Job"
+CAT_TELEGRAM_SCAM = "Telegram Scam"
+CAT_ROMANCE_SCAM = "Romance Scam"
+CAT_LOTTERY_SCAM = "Lottery Scam"
+CAT_CRYPTO_SCAM = "Crypto Scam"
+CAT_UNKNOWN = "Unknown"
+
+THREAT_CATEGORIES = [
+    CAT_PHISHING,
+    CAT_INVESTMENT_SCAM,
+    CAT_QR_FRAUD,
+    CAT_FAKE_JOB,
+    CAT_TELEGRAM_SCAM,
+    CAT_ROMANCE_SCAM,
+    CAT_LOTTERY_SCAM,
+    CAT_CRYPTO_SCAM,
+    CAT_UNKNOWN
+]

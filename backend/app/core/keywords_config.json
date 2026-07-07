@@ -1,0 +1,11 @@
+{
+  "threat": ["otp", "hack", "compromised", "auth", "secure", "login", "signin", "password", "credential", "suspend", "block", "restrict"],
+  "financial": ["claim", "gift card", "prize", "invoice", "payment", "refund", "cash", "bonus", "winner", "congratulations", "wire", "transfer"],
+  "urgency": ["urgent", "immediate", "act now", "action required", "verify", "deadline", "fast", "asap", "hurry", "limited time"],
+  "banking": ["bank", "account", "credit card", "debit card", "loan", "overdraft", "routing number", "iban", "swift", "deposit"],
+  "investment": ["investment", "passive income", "double money", "guaranteed returns", "high yield", "profit", "roi", "get rich"],
+  "crypto": ["crypto", "bitcoin", "btc", "eth", "solana", "usdt", "token", "airdrop", "presale", "mining", "wallet", "seed phrase"],
+  "employment": ["salary", "job offer", "onboarding", "registration fee", "training fee", "materials fee", "certification cost", "work from home", "remote", "wfh"],
+  "telegram": ["telegram", "channel", "group", "invite link", "join chat", "vip signals", "admin", "subscriber", "@admin"],
+  "qr": ["upi", "pa=", "pn=", "am=", "cu=", "wifi", "ssid", "geo:", "vcard", "mecard:"]
+}

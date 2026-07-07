@@ -1,0 +1,137 @@
+[
+  {
+    "name": "telegram_recruitment_fee",
+    "description": "Telegram recruitment requests with upfront onboarding/registration fees",
+    "criteria": {
+      "contains_telegram": true,
+      "contains_employment_fee": true
+    },
+    "risk_score_boost": 35,
+    "confidence": 0.9,
+    "indicator": "Telegram onboarding request with advance fee traps"
+  },
+  {
+    "name": "banking_otp_urgency",
+    "description": "Urgent requests targeting banking authentication codes or OTPs",
+    "criteria": {
+      "contains_otp": true,
+      "contains_banking": true,
+      "contains_urgency": true
+    },
+    "risk_score_boost": 45,
+    "confidence": 0.95,
+    "indicator": "Banking authentication credentials or OTP harvesting scam"
+  },
+  {
+    "name": "investment_guaranteed_returns",
+    "description": "High-yield investment guarantee claims or passive wealth doubling",
+    "criteria": {
+      "contains_investment": true,
+      "contains_guaranteed": true
+    },
+    "risk_score_boost": 40,
+    "confidence": 0.85,
+    "indicator": "Guaranteed-return high-yield investment scheme claims"
+  },
+  {
+    "name": "phishing_account_verification",
+    "description": "Phishing scams requesting immediate verification links clicks",
+    "criteria": {
+      "has_urls": true,
+      "contains_phishing": true,
+      "contains_urgency": true
+    },
+    "risk_score_boost": 30,
+    "confidence": 0.9,
+    "indicator": "Phishing redirect targeting account verification details"
+  },
+  {
+    "name": "telegram_group_scam",
+    "description": "Telegram communication or investment group redirection",
+    "criteria": {
+      "contains_telegram": true,
+      "contains_employment_fee": false
+    },
+    "risk_score_boost": 25,
+    "confidence": 0.8,
+    "indicator": "Telegram communication channel redirection"
+  },
+  {
+    "name": "advance_registration_fee",
+    "description": "Upfront onboarding, training or registration fees",
+    "criteria": {
+      "contains_employment_fee": true,
+      "contains_telegram": false
+    },
+    "risk_score_boost": 35,
+    "confidence": 0.9,
+    "indicator": "Advance registration or onboarding fee demand"
+  },
+  {
+    "name": "otp_harvesting",
+    "description": "Requests targeting verification codes or OTPs",
+    "criteria": {
+      "contains_otp": true,
+      "contains_banking": false
+    },
+    "risk_score_boost": 45,
+    "confidence": 0.95,
+    "indicator": "OTP or authentication code credentials request"
+  },
+  {
+    "name": "banking_credentials_phishing",
+    "description": "Banking credentials or institution login requests",
+    "criteria": {
+      "contains_banking": true,
+      "contains_otp": false
+    },
+    "risk_score_boost": 40,
+    "confidence": 0.85,
+    "indicator": "Banking domain or credentials request"
+  },
+  {
+    "name": "financial_urgency_pressure",
+    "description": "Urgency and pressure tactics seeking immediate action",
+    "criteria": {
+      "contains_urgency": true,
+      "contains_otp": false,
+      "contains_phishing": false
+    },
+    "risk_score_boost": 20,
+    "confidence": 0.75,
+    "indicator": "Urgency language pressure tactic"
+  },
+  {
+    "name": "investment_promises",
+    "description": "High-yield investment guarantee claims",
+    "criteria": {
+      "contains_investment": true,
+      "contains_guaranteed": false
+    },
+    "risk_score_boost": 30,
+    "confidence": 0.8,
+    "indicator": "Unverified high-yield investment promise"
+  },
+  {
+    "name": "suspicious_url_redirect",
+    "description": "Presence of unverified external URLs",
+    "criteria": {
+      "has_urls": true,
+      "contains_phishing": false
+    },
+    "risk_score_boost": 15,
+    "confidence": 0.7,
+    "indicator": "Unverified external link redirect"
+  },
+  {
+    "name": "phishing_impersonation",
+    "description": "Linguistic patterns indicating credentials harvesting or impersonation",
+    "criteria": {
+      "contains_phishing": true,
+      "has_urls": false
+    },
+    "risk_score_boost": 25,
+    "confidence": 0.8,
+    "indicator": "Impersonation or credentials harvesting pattern"
+  }
+]

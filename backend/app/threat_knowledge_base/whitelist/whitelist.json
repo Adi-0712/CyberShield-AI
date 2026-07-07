@@ -1,0 +1,24 @@
+{
+  "trusted_domains": [
+    "google.com", "microsoft.com", "apple.com", "amazon.com", "github.com", 
+    "linkedin.com", "twitter.com", "facebook.com", "netflix.com", "zoom.us", 
+    "slack.com", "adobe.com", "salesforce.com", "oracle.com", "ibm.com"
+  ],
+  "government_domains": [
+    "gov.in", "gov", "mil", "gov.uk", "gov.au", "nic.in", "usps.com", 
+    "sec.gov", "irs.gov", "nasa.gov", "who.int", "un.org"
+  ],
+  "known_upi_providers": [
+    "okaxis", "okicici", "okhdfcbank", "oksbi", "paytm", "apl", "ybl", 
+    "upi", "barodampay", "ikwik", "federal", "obc", "axl", "postbank"
+  ],
+  "official_banks": [
+    "hdfcbank.com", "icicibank.com", "sbi.co.in", "axisbank.com", 
+    "chase.com", "bankofamerica.com", "wellsfargo.com", "citibank.com", 
+    "hsbc.com", "barclays.co.uk", "standardchartered.com"
+  ],
+  "trusted_email_domains": [
+    "gmail.com", "yahoo.com", "outlook.com", "hotmail.com", "icloud.com", 
+    "protonmail.com", "zoho.com", "aol.com", "mail.com", "gmx.com"
+  ]
+}

@@ -1,0 +1,145 @@
+{
+  "Investment Scam": {
+    "description": "High-yield investment programs promising guaranteed returns or passive wealth doubling with minimal risk.",
+    "indicators": [
+      "Guaranteed profit claims",
+      "Request to contact managers on off-platform chat channels like Telegram",
+      "Sense of false urgency to make deposits"
+    ],
+    "typical_keywords": ["investment", "double money", "passive income", "guaranteed returns", "vip signals"],
+    "suggested_recommendations": [
+      "Do not transfer funds to unverified bank account coordinates or UPI handles.",
+      "Verify the investment company registration with official corporate regulators.",
+      "Avoid scheme channels promising risk-free high-yield interest payouts."
+    ],
+    "severity": "CRITICAL"
+  },
+  "Lottery Scam": {
+    "description": "Scam notifications claiming the recipient has won a large cash prize or lottery drawing that they did not buy a ticket for.",
+    "indicators": [
+      "Unsolicited winning notifications",
+      "Demands for upfront tax clearance or custom fee payments",
+      "Usage of random ticket reference IDs"
+    ],
+    "typical_keywords": ["lottery", "jackpot", "winner", "congratulations", "lucky draw", "sweepstakes"],
+    "suggested_recommendations": [
+      "Never pay upfront fees to claim a prize or clear custom packages.",
+      "Do not share verification OTPs or billing details.",
+      "Ignore congratulations alerts from unrecognized numbers."
+    ],
+    "severity": "HIGH"
+  },
+  "Phishing": {
+    "description": "Social engineering attacks requesting users to click cloned links to verify details or confirm account logins.",
+    "indicators": [
+      "Account suspension warning flags",
+      "Direct requests to sign in or update passwords",
+      "Usage of misspelt or typosquatted brand domains"
+    ],
+    "typical_keywords": ["login", "signin", "password", "verification link", "update details", "suspend"],
+    "suggested_recommendations": [
+      "Do not enter passwords or session OTPs on redirect pages.",
+      "Manually navigate to official company portals to check alerts.",
+      "Report typosquatted URLs to domain registrars."
+    ],
+    "severity": "HIGH"
+  },
+  "Banking Scam": {
+    "description": "Fraudulent messages claiming unauthorized credit card charges or account freezes to steal credentials and OTP codes.",
+    "indicators": [
+      "Urgent debit alert messages",
+      "Requests to confirm debit/credit card CVV or PIN numbers",
+      "OTP codes request prompts"
+    ],
+    "typical_keywords": ["bank", "account", "credit card", "otp", "unauthorized", "freeze"],
+    "suggested_recommendations": [
+      "Never share OTP verification codes with anyone, including support agents.",
+      "Contact your official bank helpline directly using the number on your debit card.",
+      "Freeze compromised accounts immediately via your mobile banking app."
+    ],
+    "severity": "CRITICAL"
+  },
+  "Job Scam": {
+    "description": "Fraudulent job offers requesting job seekers to pay upfront registration or training fees to secure employment.",
+    "indicators": [
+      "Upfront payment requests for onboarding materials or certifications",
+      "Extremely low qualifications paired with high part-time compensation figures",
+      "Off-platform messaging requests (e.g. Telegram or WhatsApp)"
+    ],
+    "typical_keywords": ["salary", "job offer", "registration fee", "training fee", "remote", "wfh"],
+    "suggested_recommendations": [
+      "Never pay money to get a job. Reputable employers cover all training and onboarding costs.",
+      "Verify the job vacancy on the official company careers page.",
+      "Avoid jobs requesting payments via UPI or cryptocurrency."
+    ],
+    "severity": "HIGH"
+  },
+  "Telegram Scam": {
+    "description": "Scam channels or bots distributing pump signals, referral bonuses, or trading signal invites.",
+    "indicators": [
+      "Invites to join VIP channels promising daily payouts",
+      "Crypto token presale or pump indicators",
+      "Heavy referral bonus structures"
+    ],
+    "typical_keywords": ["telegram", "channel", "group", "invite link", "vip signals"],
+    "suggested_recommendations": [
+      "Avoid joining private group handles promoting speculative tokens or signal schemes.",
+      "Never link cryptocurrency wallets to unverified web dapps shared in chat channels."
+    ],
+    "severity": "MEDIUM"
+  },
+  "Crypto Scam": {
+    "description": "Scams demanding deposit transfers or seed phrase keys to claim fake token giveaways or secure wallets.",
+    "indicators": [
+      "Giveaway token double payouts scams",
+      "Requests for crypto wallet private keys or backup seed phrases",
+      "Presale token claims on unofficial decentralized applications"
+    ],
+    "typical_keywords": ["crypto", "bitcoin", "solana", "token", "airdrop", "seed phrase"],
+    "suggested_recommendations": [
+      "Never share your 12 or 24-word backup seed phrase with any website or support agent.",
+      "Revoke unauthorized contract approvals from your crypto wallets.",
+      "Ignore double giveaway signals."
+    ],
+    "severity": "CRITICAL"
+  },
+  "Romance Scam": {
+    "description": "Feigned romantic interest used to gain a victim's trust before requesting bank wire transfers.",
+    "indicators": [
+      "Quick declaration of love paired with financial emergencies",
+      "Excuses to avoid video calls or in-person meetings",
+      "Requests for flight ticket or medical deposit transfers"
+    ],
+    "typical_keywords": ["flight ticket", "medical emergency", "love", "help me", "money transfer"],
+    "suggested_recommendations": [
+      "Never send money to someone you have only met online.",
+      "Reverse search profile photos to identify cloned accounts."
+    ],
+    "severity": "MEDIUM"
+  },
+  "QR Fraud": {
+    "description": "Malicious QR codes tricking victims into initiating UPI payment transfers instead of receiving money.",
+    "indicators": [
+      "Claims that scanning a QR code is required to receive cash deposits",
+      "QR directs to payment request (UPI pa= link) instead of a regular website",
+      "WiFi connection setup redirects to credit card payment portals"
+    ],
+    "typical_keywords": ["upi", "pa=", "scan qr", "receive money"],
+    "suggested_recommendations": [
+      "You never need to enter your UPI PIN to receive money. PINs are only required to send payments.",
+      "Audit the payee address carefully on your transaction screen before approving."
+    ],
+    "severity": "HIGH"
+  },
+  "Unknown": {
+    "description": "Payload does not match configured threat profiles.",
+    "indicators": [
+      "Unclassified heuristical flags"
+    ],
+    "typical_keywords": [],
+    "suggested_recommendations": [
+      "Proceed with caution. Check for spelling inconsistencies and unsecure links."
+    ],
+    "severity": "SAFE"
+  }
+}

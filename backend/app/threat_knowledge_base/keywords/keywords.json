@@ -1,0 +1,95 @@
+{
+  "urgency": [
+    "urgent", "immediate", "act now", "action required", "verify", "deadline", "fast", "asap", 
+    "hurry", "limited time", "suspension", "blocked", "restricted", "final warning", "expires", 
+    "terminate", "unauthorized", "compromised", "prevent", "lockout", "now", "critical", 
+    "immediately", "freeze", "deactivation", "recovery", "alert", "quickly", "today"
+  ],
+  "financial": [
+    "claim", "gift card", "prize", "invoice", "payment", "refund", "cash", "bonus", "winner", 
+    "congratulations", "wire", "transfer", "payout", "reward", "earnings", "commission", "rebate", 
+    "funds", "compensation", "grant", "lottery", "jackpot", "voucher", "dollar", "rupees", 
+    "deposit", "withdrew", "transaction", "reimbursement", "salary"
+  ],
+  "banking": [
+    "bank", "account", "credit card", "debit card", "loan", "overdraft", "routing number", 
+    "iban", "swift", "deposit", "atm", "pin", "checking", "savings", "statement", "wire transfer", 
+    "branch", "vault", "mortgage", "interest", "balance", "lender", "creditor", "billing", 
+    "chargeback", "transaction id", "cvv", "cardholder", "online banking", "mobile banking"
+  ],
+  "upi": [
+    "upi", "vpa", "payee", "payer", "upi id", "gpay", "phonepe", "paytm", "bhim", "yono", 
+    "request money", "collect request", "scan qr", "upi pin", "transaction limit", "instant transfer", 
+    "bank transfer", "wallet link", "merchant", "payment link", "upi address", "payment status", 
+    "remittance", "npci", "auto debit", "mandate", "recurring payment", "upi handle"
+  ],
+  "investment": [
+    "investment", "passive income", "double money", "guaranteed returns", "high yield", 
+    "profit", "roi", "get rich", "shares", "bonds", "forex", "trading signals", "wealth", 
+    "mutual funds", "portfolio", "leverage", "dividends", "crypto signals", "fixed deposit", 
+    "yield", "capital", "equity", "initial deposit", "daily returns", "financial freedom", 
+    "safe investment", "secured profit", "fund manager", "stock broker", "investing"
+  ],
+  "lottery": [
+    "lottery", "jackpot", "lucky draw", "raffle", "sweepstakes", "draw date", "scratch card", 
+    "grand prize", "ticket number", "megamillions", "powerball", "crore", "millions", 
+    "winner list", "claim department", "processing fee", "tax clearance", "customs charge", 
+    "winning notification", "awarded", "cash prize", "first prize", "consolation prize", 
+    "official lottery", "bumber draw", "spin wheel", "free lottery", "giveaway"
+  ],
+  "crypto": [
+    "crypto", "bitcoin", "btc", "eth", "solana", "usdt", "token", "airdrop", "presale", 
+    "mining", "wallet", "seed phrase", "ethereum", "blockchain", "private key", "smart contract", 
+    "memecoin", "dex", "cex", "staking", "liquidity pool", "swap", "hash rate", "metaverse", 
+    "nft", "whitepaper", "gas fee", "ledger", "trezor", "trust wallet", "metamask", "crypto listing"
+  ],
+  "employment": [
+    "salary", "job offer", "onboarding", "registration fee", "training fee", "materials fee", 
+    "certification cost", "work from home", "remote", "wfh", "part-time", "full-time", "hiring", 
+    "recruiting", "interview", "resume", "vacancy", "hourly rate", "commission-based", 
+    "freelance", "contractor", "job description", "human resources", "hr", "apply now", 
+    "monthly allowance", "flexible hours", "no experience", "training provided", "onboarding charge"
+  ],
+  "telegram": [
+    "telegram", "channel", "group", "invite link", "join chat", "vip signals", "admin", 
+    "subscriber", "@admin", "tg link", "telegram handler", "t.me", "telegram group", 
+    "channel link", "broadcast", "telegram bot", "crypto group", "pump signal", "insider info", 
+    "telegram support", "private channel", "exclusive group", "tg channel"
+  ],
+  "whatsapp": [
+    "whatsapp", "wa.me", "whatsapp group", "wa link", "whatsapp number", "message me", 
+    "text on whatsapp", "whatsapp chat", "whatsapp support", "chat link", "broadcast list", 
+    "whatsapp business", "forwarded", "status", "green badge", "whatsapp admin", 
+    "whatsapp call", "whatsapp contact", "whatsapp community", "wa group"
+  ],
+  "phishing": [
+    "login", "signin", "password", "credential", "auth", "verification link", "update details", 
+    "confirm identity", "billing portal", "security alert", "suspicious login", "device verification", 
+    "reset link", "expired session", "re-authenticate", "login attempts", "secure link", 
+    "access recovery", "account details", "identity theft", "cloned page", "phishing target"
+  ],
+  "account_verification": [
+    "verify", "verification", "verification code", "confirm", "activate", "reactivate", 
+    "validate", "validation", "identity verification", "verify account", "kyc", "documents", 
+    "verification process", "verification required", "status pending", "verify details", 
+    "verification link", "authenticate", "auth code", "sms code", "security check"
+  ],
+  "government": [
+    "government", "official", "irs", "tax", "police", "customs", "court", "fbi", "cia", 
+    "national", "federal", "department", "ministry", "agency", "warrant", "arrest", "investigation", 
+    "compliance", "regulation", "legal", "official notice", "supreme court", "state police", 
+    "federal reserve", "audit", "treasury", "social security", "medicare"
+  ],
+  "delivery_scam": [
+    "delivery", "package", "parcel", "shipping", "courier", "fedex", "ups", "dhl", "usps", 
+    "tracking number", "post office", "customs fee", "unpaid duty", "missed delivery", 
+    "reschedule", "address verification", "warehouse", "postage", "dispatch", "transit", 
+    "shipment", "undelivered", "parcel locker", "shipping notification"
+  ],
+  "customer_support": [
+    "customer support", "helpdesk", "tech support", "service desk", "agent", "support team", 
+    "ticket", "case number", "contact support", "call center", "toll free", "support lines", 
+    "live chat", "representative", "help center", "customer care", "resolution", "inquiry", 
+    "technical team", "support department", "helpline"
+  ]
+}
