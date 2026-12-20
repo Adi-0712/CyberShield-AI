@@ -1,4 +1,4 @@
-// CyberShield AI - Mock Data & Content for Hackathon Presentation
+// SocialShield AI - Mock Data & Content for Hackathon Presentation
 
 export const problemCards = [
   {
@@ -73,7 +73,7 @@ export const failureCards = [
 ];
 
 export const solutionFlow = [
-  { step: "User Input", desc: "User copies and pastes a suspicious DM, message, or URL into the CyberShield scanner." },
+  { step: "User Input", desc: "User copies and pastes a suspicious DM, message, or URL into the SocialShield scanner." },
   { step: "AI Analysis", desc: "Our NLP model parses semantic structures, urgency markers, and linguistic fraud indicators." },
   { step: "Threat Detection", desc: "Cross-references suspicious entities and flags conversational scam matches." },
   { step: "Risk Engine", desc: "Calculates a composite risk score based on multi-layered heuristic features." },
@@ -156,13 +156,6 @@ export const roadmapTimeline = [
   { phase: "Phase 4", title: "Browser Extension", desc: "Release Chromium & Firefox extensions to overlay real-time risk scores on Twitter/X, Discord, and LinkedIn." },
   { phase: "Phase 5", title: "WhatsApp & Telegram Bots", desc: "Launch automated chat forwarders, letting non-technical users forward questionable messages for instant scanning." },
   { phase: "Phase 6", title: "Deepfake Detection", desc: "Deploy multimodal classifiers to evaluate synthetic voice recordings and AI-generated scam videos." }
-];
-
-export const teamMembers = [
-  { name: "Aditya", role: "AI Research Engineer & Core NLP Architect" },
-  { name: "Shresth", role: "Backend Architect & Cybersecurity Lead" },
-  { name: "Prasann", role: "Lead Frontend Architect & UI/UX Designer" },
-  { name: "Neeraj", role: "DevOps Lead & Cloud Security Administrator" }
 ];
 
 export const scanTemplates = [
