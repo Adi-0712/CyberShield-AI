@@ -10,8 +10,7 @@ import {
 
 import { 
   problemCards, failureCards, solutionFlow, 
-  coreFeatures, technologyCards, roadmapTimeline, 
-  teamMembers 
+  coreFeatures, technologyCards, roadmapTimeline 
 } from '../data/mockData';
 
 import Workspace from '../components/Workspace';
@@ -105,7 +104,7 @@ const LandingPage = () => {
             transition={{ duration: 0.8, delay: 0.1 }}
             className="font-orbitron font-extrabold text-5xl sm:text-6xl md:text-7xl lg:text-8xl tracking-tight bg-clip-text text-transparent bg-gradient-to-r from-white via-slate-200 to-blue-500 leading-none select-none"
           >
-            CyberShield <span className="text-cyan-400">AI</span>
+            SocialShield <span className="text-cyan-400">AI</span>
           </motion.h1>
 
           <motion.p
@@ -269,7 +268,7 @@ const LandingPage = () => {
               Technical Pipeline
             </h2>
             <h3 className="font-orbitron font-extrabold text-3xl sm:text-4xl text-white mt-2 leading-tight">
-              How CyberShield AI Resolves the Gaps
+              How SocialShield AI Resolves the Gaps
             </h3>
             <p className="text-slate-400 text-sm mt-4">
               We process input through an advanced Explainable NLP and Link Redirection Evaluation pipeline.
@@ -324,7 +323,7 @@ const LandingPage = () => {
               Platform Features
             </h3>
             <p className="text-slate-400 text-sm mt-4">
-              CyberShield AI combines natural language heuristics with real-time blacklists to deliver complete protection.
+              SocialShield AI combines natural language heuristics with real-time blacklists to deliver complete protection.
             </p>
           </div>
 
@@ -443,7 +442,7 @@ const LandingPage = () => {
               Technology Architecture
             </h3>
             <p className="text-slate-400 text-sm mt-4">
-              We leverage modern AI, high-speed routing microservices, and lightweight containers to power CyberShield.
+              We leverage modern AI, high-speed routing microservices, and lightweight containers to power SocialShield.
             </p>
           </div>
 
@@ -696,13 +695,13 @@ const LandingPage = () => {
       <section className="py-24 relative overflow-hidden bg-slate-950/40 border-t border-white/5">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           
-          {/* Subsection 1: Why CyberShield AI is Different */}
+          {/* Subsection 1: Why SocialShield AI is Different */}
           <div className="text-center max-w-3xl mx-auto mb-16">
             <h2 className="font-orbitron font-bold text-xs uppercase tracking-widest text-cyan-400">
               Technology Innovation
             </h2>
             <h3 className="font-orbitron font-extrabold text-3xl sm:text-4xl text-white mt-2 leading-tight">
-              Why CyberShield AI is Different
+              Why SocialShield AI is Different
             </h3>
             <p className="text-slate-400 text-sm mt-4">
               Unlike simple pattern matchers or general AI models, we combine structured feature extractors with a dedicated security scoring pipeline.
@@ -751,7 +750,7 @@ const LandingPage = () => {
                 Large language models are general-purpose calculators. They excel at rewriting text but lack the context, security controls, and speed required for enterprise cybersecurity threat intelligence.
               </p>
               <p className="text-slate-500 text-xs leading-relaxed">
-                CyberShield AI coordinates deep structural heuristics, DNS redirect scans, and deterministic risk score matrix models that ChatGPT cannot reproduce.
+                SocialShield AI coordinates deep structural heuristics, DNS redirect scans, and deterministic risk score matrix models that ChatGPT cannot reproduce.
               </p>
             </div>
             <div className="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-4">
@@ -882,52 +881,6 @@ const LandingPage = () => {
         </div>
       </section>
 
-      {/* ---------------- SECTION 10: MEET THE TEAM ---------------- */}
-      <section id="team" className="py-24 relative overflow-hidden border-t border-white/5">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center max-w-3xl mx-auto mb-16">
-            <h2 className="font-orbitron font-bold text-xs uppercase tracking-widest text-cyan-400">
-              Core Creators
-            </h2>
-            <h3 className="font-orbitron font-extrabold text-3xl sm:text-4xl text-white mt-2 leading-tight">
-              Meet the Team
-            </h3>
-            <p className="text-slate-400 text-sm mt-4">
-              The builders engineering CyberShield's frontend and AI processing pipelines.
-            </p>
-          </div>
-
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 max-w-6xl mx-auto">
-            {teamMembers.map((member, idx) => (
-              <motion.div
-                initial={{ opacity: 0, scale: 0.95 }}
-                whileInView={{ opacity: 1, scale: 1 }}
-                viewport={{ once: true }}
-                transition={{ duration: 0.5, delay: idx * 0.1 }}
-                key={member.name}
-                className="glass-panel p-6 rounded-xl border border-white/5 text-center relative overflow-hidden group hover:border-blue-500/20"
-              >
-                {/* Silhouette avatar placeholder with glowing ring */}
-                <div className="relative w-20 h-20 rounded-full mx-auto bg-slate-900 border-2 border-slate-800 flex items-center justify-center overflow-hidden group-hover:border-cyan-400 transition-colors duration-300">
-                  <span className="font-orbitron font-bold text-xl text-slate-400 group-hover:text-cyan-400 transition-colors">{member.name[0]}</span>
-                  <div className="absolute inset-0 bg-gradient-to-tr from-blue-500/10 to-purple-500/10 opacity-0 group-hover:opacity-100 transition-opacity"></div>
-                </div>
-
-                <h4 className="font-orbitron font-bold text-md text-white mt-4">{member.name}</h4>
-                <p className="text-[11px] font-mono text-slate-500 uppercase tracking-widest mt-1">Role Placeholder</p>
-                <p className="text-slate-400 text-xs mt-3 leading-relaxed">{member.role}</p>
-
-                {/* Social placeholders */}
-                <div className="flex justify-center gap-3 mt-4 pt-4 border-t border-white/5">
-                  <a href="#linkedin" className="text-slate-500 hover:text-white transition-colors"><Linkedin className="w-4 h-4" /></a>
-                  <a href="#github" className="text-slate-500 hover:text-white transition-colors"><Github className="w-4 h-4" /></a>
-                </div>
-              </motion.div>
-            ))}
-          </div>
-        </div>
-      </section>
-
       {/* ---------------- SECTION 11: DEMO SCANNER SECTION ---------------- */}
       <section id="demo" className="py-24 relative overflow-hidden border-t border-white/5 bg-slate-950/20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -1012,7 +965,7 @@ const LandingPage = () => {
               <a href="#home" onClick={(e) => handleSmoothScroll(e, 'home')} className="flex items-center gap-2">
                 <Shield className="w-6 h-6 text-cyan-400" />
                 <span className="font-orbitron font-bold text-lg tracking-wider text-white">
-                  CyberShield<span className="text-cyan-400">AI</span>
+                  SocialShield<span className="text-cyan-400">AI</span>
                 </span>
               </a>
               <p className="text-slate-400 text-xs max-w-sm leading-relaxed">
@@ -1037,14 +990,14 @@ const LandingPage = () => {
             <div className="md:col-span-3 flex flex-col gap-3">
               <span className="font-orbitron font-bold text-xs text-white uppercase tracking-wider mb-1">Developer Links</span>
               <div className="flex flex-col gap-2.5">
-                <a href="#github-cybershield" className="inline-flex items-center gap-2 text-xs text-slate-400 hover:text-white transition-colors">
+                <a href="#github-socialshield" className="inline-flex items-center gap-2 text-xs text-slate-400 hover:text-white transition-colors">
                   <Github className="w-4 h-4" /> GitHub Repository
                 </a>
-                <a href="#linkedin-cybershield" className="inline-flex items-center gap-2 text-xs text-slate-400 hover:text-white transition-colors">
+                <a href="#linkedin-socialshield" className="inline-flex items-center gap-2 text-xs text-slate-400 hover:text-white transition-colors">
                   <Linkedin className="w-4 h-4" /> LinkedIn Organization
                 </a>
-                <a href="mailto:contact@cybershield.ai" className="inline-flex items-center gap-2 text-xs text-slate-400 hover:text-white transition-colors">
-                  <Mail className="w-4 h-4" /> contact@cybershield.ai
+                <a href="mailto:contact@socialshield.ai" className="inline-flex items-center gap-2 text-xs text-slate-400 hover:text-white transition-colors">
+                  <Mail className="w-4 h-4" /> contact@socialshield.ai
                 </a>
               </div>
             </div>
@@ -1053,10 +1006,10 @@ const LandingPage = () => {
           {/* Copyright Row */}
           <div className="mt-12 pt-8 border-t border-white/5 flex flex-col sm:flex-row items-center justify-between gap-4">
             <span className="text-[11px] text-slate-500 font-mono">
-              © 2026 CyberShield AI
+              © {new Date().getFullYear()} SocialShield AI. All rights reserved.
             </span>
-            <span className="text-[11px] text-slate-500 font-mono">
-              Protect Before You Click.
+            <span className="text-[10px] font-mono text-cyan-400/60 bg-cyan-950/10 py-1 px-3 rounded-full border border-cyan-500/10">
+              Explainable Cybersecurity Model v1.0.0-Beta
             </span>
           </div>
         </div>
